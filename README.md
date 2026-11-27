@@ -1,6 +1,6 @@
-![gunbread0418 · 백엔드 개발자 · 서버 위에 빵을 올린 그림](./assets/profile-banner.jpg)
+# 임건빈
 
-Java와 Spring Boot로 백엔드를 만드는 **임건빈**입니다. 팀 프로젝트에서는 제가 만든 API를 Android와 웹 화면에 연결하고 서버 배포도 맡았습니다.
+Java와 Spring Boot로 백엔드를 만듭니다. 팀 프로젝트에서는 제가 만든 API를 Android와 웹 화면에 연결하고 서버 배포도 맡았습니다.
 
 ## 팀 프로젝트에서 맡은 일
 
