@@ -5,11 +5,11 @@ AWS EC2에 개발 서버와 운영 서버를 구성하고, Jenkins와 Docker Com
 
 ## 프로젝트
 
-| 프로젝트 | 서비스와 맡은 일 |
+| 프로젝트 | 한 줄 소개 |
 | --- | --- |
-| [**HearO**](https://github.com/gunbread0418/hearO) | 콜센터 대기열을 Redis로 관리하고 [상담원 자동 배정](https://github.com/gunbread0418/hearO/blob/main/backend/src/main/java/com/ssafy/hearo/domain/matching/service/CounselorScoreService.java)을 구현했습니다. |
-| [**댕동여지도**](https://github.com/gunbread0418/daengdong) | 반려견 산책 앱의 [주변 위험 구역 검색](https://github.com/gunbread0418/daengdong/blob/main/backend/src/main/java/com/e108/be/domain/safety/repository/RiskReportRepository.java)과 [서버 배포 자동화](https://github.com/gunbread0418/daengdong/blob/main/backend/Jenkinsfile)를 맡았습니다. |
-| [**WISH**](https://github.com/gunbread0418/WISH) | 아이의 [체조 동작을 기록](https://github.com/gunbread0418/WISH/blob/main/backend/src/main/java/com/comong/backend/domain/exercise/service/ExerciseSessionService.java)해 [3D로 재생](https://github.com/gunbread0418/WISH/blob/main/frontend/apps/guardian/src/features/dashboard/components/Character3D.tsx)하고, [활동 통계 조회 속도](https://github.com/gunbread0418/WISH/commit/460bfa38e4a0c4a1107c75988a927c7350a62273)를 개선했습니다. |
+| [**HearO**](https://github.com/gunbread0418/hearO) | 통화 중 폭언을 감지하고 상담원에게 실시간 응대 가이드를 제공하는 AI 상담 지원 서비스 |
+| [**댕동여지도**](https://github.com/gunbread0418/daengdong) | 반려견에 맞는 산책 코스를 추천하고 주변 위험 구역을 알려주는 앱 |
+| [**WISH**](https://github.com/gunbread0418/WISH) | 소아암 환아가 병실에서도 체조와 음악 등 방과 후 활동을 즐길 수 있는 게임 |
 
 ## 기술 스택
 
