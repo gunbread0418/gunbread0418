@@ -9,7 +9,7 @@ AWS EC2에 개발 서버와 운영 서버를 구성하고, Jenkins와 Docker Com
 | --- | --- |
 | [**HearO**](https://github.com/gunbread0418/hearO) | 통화 중 폭언을 감지하고 상담원에게 실시간 응대 가이드를 제공하는 AI 상담 지원 서비스 |
 | [**댕동여지도**](https://github.com/gunbread0418/daengdong) | 반려견에 맞는 산책 코스를 추천하고 주변 위험 구역을 알려주는 앱 |
-| [**WISH**](https://github.com/gunbread0418/WISH) | 소아암 환아가 병실에서도 체조와 음악 등 방과 후 활동을 즐길 수 있는 게임 |
+| [**WISH**](https://github.com/gunbread0418/WISH) | 소아암 환아가 병실에서 체조와 음악 활동을 즐기고 보호자가 그 기록을 살펴볼 수 있는 디지털 일상 회복 플랫폼 |
 
 ## 기술 스택
 
