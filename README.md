@@ -5,11 +5,11 @@ AWS EC2에 개발 서버와 운영 서버를 구성하고, Jenkins와 Docker Com
 
 ## 프로젝트
 
-| 프로젝트 | 한 줄 소개 |
-| --- | --- |
-| [**HearO**](https://github.com/gunbread0418/hearO) | WebRTC 통화에서 AI로 폭언을 감지하는 상담원 보호 서비스 |
-| [**댕동여지도**](https://github.com/gunbread0418/daengdong) | PostGIS와 Tmap을 활용한 반려견 맞춤 산책 경로 추천 앱 |
-| [**WISH**](https://github.com/gunbread0418/WISH) | MediaPipe 동작 인식을 활용한 소아암 환아의 일상 회복 플랫폼 |
+**🎧 [HearO](https://github.com/gunbread0418/hearO) : 음성 인식으로 폭언을 감지하고 RAG로 응대 가이드를 제공하는 콜센터 상담 지원 서비스**
+
+**🐾 [댕동여지도](https://github.com/gunbread0418/daengdong) : 산책 이력에 맞춰 코스를 추천하고 PostGIS로 주변 위험 구역을 찾는 반려견 산책 앱**
+
+**🌟 [WISH](https://github.com/gunbread0418/WISH) : MediaPipe 동작 인식으로 소아암 환아의 체조와 태권도 활동을 돕는 일상 회복 플랫폼**
 
 ## 기술 스택
 
