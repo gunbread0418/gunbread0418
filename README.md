@@ -1,8 +1,5 @@
 # 임건빈
 
-Java와 Spring Boot로 백엔드를 개발합니다.<br>
-AWS EC2에 개발 서버와 운영 서버를 구성하고, Jenkins와 Docker Compose로 CI/CD 파이프라인을 구축했습니다.
-
 ## 프로젝트
 
 **🎧 [HearO](https://github.com/gunbread0418/hearO) : 음성 인식으로 폭언을 감지하고 RAG로 응대 가이드를 제공하는 콜센터 상담 지원 서비스**
